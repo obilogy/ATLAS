@@ -186,3 +186,4 @@ This project is licensed under the GNU General Public License v3.0 - see the LIC
 ## Contact
 
 Sebastian Duno-Miranda, sebastian.duno-miranda@uvm.edu
+Updated contact email 03/27/26: sdunomir@stanford.edu
